@@ -1,1 +1,1 @@
-This section is for Kubeflow Notebooks v2.
+[Kubeflow Notebooks](https://www.kubeflow.org/docs/components/notebooks/overview/) runs interactive development environments for AI, ML, and Data workloads on Kubernetes.
