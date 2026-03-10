@@ -1,3 +1,7 @@
+## What is a WorkspaceKind?
+
+TBA
+
 ## Sample WorkspaceKinds
 
 We provide a few sample WorkspaceKind's to get you familar with how they work.
