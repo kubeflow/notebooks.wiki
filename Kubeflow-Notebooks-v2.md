@@ -14,3 +14,7 @@ TBA
 Please share bugs and feedback on the [GitHub Issue Tracker](https://github.com/kubeflow/notebooks/issues)
 
 We also have a [Slack Server](https://www.kubeflow.org/docs/about/community/#kubeflow-slack-channels), after joining it, join the [`#kubeflow-notebooks`](https://cloud-native.slack.com/archives/C073W562HFY) channel, feel free to start a thread with ideas or general feedback.
+
+## Install and Usage
+
+...
